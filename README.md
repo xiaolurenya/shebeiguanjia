@@ -6,7 +6,7 @@
 
 **内网设备资产管理系统** · 单文件部署 · 零依赖 · 数据全部保存在本地
 
-[下载最新版](../../releases/latest) · [功能说明](#功能) · [部署方式](#部署)
+[下载最新版](https://github.com/xiaolurenya/shebeiguanjia/releases/latest) · [介绍页](https://xiaolurenya.github.io/shebeiguanjia/) · [部署方式](#部署)
 
 </div>
 
@@ -79,18 +79,28 @@
 - 二维码可扫出设备详情页、巡检打卡页
 - 一键生成资产盘点报告（可打印）
 
+## 下载
+
+| 文件 | 说明 |
+| --- | --- |
+| `shebeiguanjia-setup-1.2.0.exe` | 安装版，双击安装，桌面出图标（推荐） |
+| `shebeiguanjia-portable-1.2.0.exe` | 免安装版，放任意目录双击即用 |
+| `SHA256SUMS.txt` | 校验值 |
+
+从 [Releases](https://github.com/xiaolurenya/shebeiguanjia/releases/latest) 下载。
+
 ## 部署
 
 ### 方式一：安装版（推荐）
 
-1. 下载 `设备管家-安装程序.exe`
+1. 下载 `shebeiguanjia-setup-1.2.0.exe`
 2. 双击安装（会请求管理员权限，因为要写 Program Files）
 3. 装完桌面出现快捷方式，双击打开
 4. 默认访问密码 `admin123`，**登录后请立即修改**
 
 ### 方式二：免安装版
 
-下载 `设备管家-浏览器版.exe`，放到任意目录双击。控制台会显示访问地址：
+下载 `shebeiguanjia-portable-1.2.0.exe`，放到任意目录双击。控制台会显示访问地址：
 
 ```
 设备管家已启动
@@ -155,10 +165,10 @@ Windows 图标缓存问题。任务管理器重启「Windows 资源管理器」�
 
 ## 更新记录
 
-见 [Releases](../../releases)。
+见 [Releases](https://github.com/xiaolurenya/shebeiguanjia/releases)。
 
 ## 说明
 
 本仓库为**发布仓库**，仅包含安装包与文档。源码不开源。
 
-遇到问题请提 [Issue](../../issues)，附上系统版本和截图。
+遇到问题请提 [Issue](https://github.com/xiaolurenya/shebeiguanjia/issues)，附上系统版本和截图。
