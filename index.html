@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设备管家 · 内网设备资产管理系统</title>
+<meta name="description" content="内网设备资产管理系统，单文件部署、零依赖、数据本地保存。管理路由器、交换机、摄像头、电脑等设备台账。">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070f18;color:#dbeafe;font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:#22d3ee;text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{padding:64px 0 48px;text-align:center;background:radial-gradient(600px 300px at 50% 0%,rgba(34,211,238,.13),transparent 70%)}
+header img{width:88px;height:88px;border-radius:20px;box-shadow:0 10px 40px rgba(34,211,238,.25)}
+h1{font-size:38px;margin:18px 0 8px;letter-spacing:.5px}
+.sub{color:#7d9bb8;font-size:16px}
+.btns{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:11px;font-weight:700;font-size:15px;
+background:linear-gradient(180deg,#22d3ee,#0ea5e9);color:#04202e}
+.btn.g{background:transparent;border:1px solid #1e4763;color:#bfe6ff}
+h2{font-size:22px;margin:56px 0 18px;padding-left:12px;border-left:3px solid #22d3ee}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,#0f2233,#0b1a28);border:1px solid #17374f;border-radius:14px;padding:18px}
+.card h3{margin:0 0 8px;font-size:15px;color:#8fd4f5}
+.card p{margin:0;font-size:13.5px;color:#9fc0dc;line-height:1.65}
+.shot{border:1px solid #17374f;border-radius:14px;overflow:hidden;margin:14px 0}
+.shot img{width:100%;display:block}
+ul{padding-left:20px;color:#9fc0dc;font-size:14.5px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{padding:9px 12px;border-bottom:1px solid #102738;text-align:left}
+th{color:#8fd4f5;font-weight:600}
+code{background:#0c1c2a;padding:2px 7px;border-radius:5px;font-size:13px;color:#7dd3fc}
+pre{background:#0c1c2a;border:1px solid #17374f;border-radius:10px;padding:14px;overflow:auto;font-size:13px;color:#bfe6ff}
+footer{margin-top:70px;padding:30px 0;border-top:1px solid #102738;text-align:center;color:#5d87a8;font-size:13px}
+</style></head><body>
+<header><div class="wrap">
+<img src="docs/icon.png" alt="设备管家">
+<h1>设备管家</h1>
+<div class="sub">内网设备资产管理系统 · 单文件部署 · 零依赖 · 数据本地保存</div>
+<div class="btns">
+<a class="btn" href="https://github.com/xiaolurenya/shebeiguanjia/releases/latest">下载最新版</a>
+<a class="btn g" href="https://github.com/xiaolurenya/shebeiguanjia">GitHub 仓库</a>
+</div>
+</div></header>
+<div class="wrap">
+
+<h2>它解决什么问题</h2>
+<div class="grid">
+<div class="card"><h3>设备信息散在 Excel</h3><p>编号、IP、型号、维保到期分散在多张表，查一台设备要翻半天。统一台账，一搜就有。</p></div>
+<div class="card"><h3>摄像头 IP 忘了</h3><p>内置扫描，输入网段自动发现在线设备，识别摄像头端口，扫完直接登记。</p></div>
+<div class="card"><h3>交换机命令记不住</h3><p>点选端口和 VLAN，自动生成华为/H3C/思科/锐捷的完整配置，带注释。</p></div>
+<div class="card"><h3>盘点靠人跑</h3><p>一键生成盘点报告，标签批量打印，二维码贴在设备上扫码即查。</p></div>
+</div>
+
+<h2>界面</h2>
+<div class="shot"><img src="docs/dashboard.png" alt="概览"></div>
+<div class="shot"><img src="docs/print-labels.png" alt="标签打印"></div>
+
+<h2>核心功能</h2>
+<table>
+<tr><th>模块</th><th>能力</th></tr>
+<tr><td>资产台账</td><td>登记 / 编辑 / 批量导入导出 / 维保预警 / 折旧统计 / 操作日志</td></tr>
+<tr><td>网络工具</td><td>网段扫描、IP 占用图、网络拓扑、扫描直接入台账</td></tr>
+<tr><td>交换机</td><td>点选配 VLAN、场景化配置向导、防火墙策略、串口直连</td></tr>
+<tr><td>标签</td><td>四种样式、七种尺寸、实时预览、二维码</td></tr>
+<tr><td>数据</td><td>自动备份、完整备份下载、操作留痕</td></tr>
+</table>
+
+<h2>部署</h2>
+<p>下载安装包，双击安装，浏览器打开即可。默认密码 <code>admin123</code>，登录后请立刻修改。</p>
+<pre>本机访问:   http://127.0.0.1:19880
+局域网访问: http://192.168.1.100:19880</pre>
+<p>防火墙放行：<code>netsh advfirewall firewall add rule name="设备管家" dir=in action=allow protocol=TCP localport=19880</code></p>
+
+<h2>系统要求</h2>
+<table>
+<tr><th>项目</th><th>要求</th></tr>
+<tr><td>系统</td><td>Windows 10 / 11 / Server 2016+ 64 位</td></tr>
+<tr><td>内存</td><td>2 GB 以上</td></tr>
+<tr><td>硬盘</td><td>200 MB</td></tr>
+<tr><td>浏览器</td><td>Chrome / Edge 最新版</td></tr>
+</table>
+
+<h2>说明</h2>
+<ul>
+<li>数据全部保存在本机，不上传任何服务器</li>
+<li>密码 scrypt 加盐哈希，会话 HttpOnly</li>
+<li>本仓库为发布仓库，源码不开源</li>
+</ul>
+
+</div>
+<footer>设备管家 · 内网设备资产管理系统</footer>
+</body></html>
