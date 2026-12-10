@@ -83,8 +83,8 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `shebeiguanjia-setup-1.2.3.exe` | 安装版，双击安装，桌面出图标（推荐） |
-| `shebeiguanjia-portable-1.2.3.exe` | 免安装版，放任意目录双击即用 |
+| `shebeiguanjia-setup-1.2.4.exe` | 安装版，双击安装，桌面出图标（推荐） |
+| `shebeiguanjia-portable-1.2.4.exe` | 免安装版，放任意目录双击即用 |
 | `SHA256SUMS.txt` | 校验值 |
 
 从 [Releases](https://github.com/xiaolurenya/shebeiguanjia/releases/latest) 下载。
@@ -93,14 +93,14 @@
 
 ### 方式一：安装版（推荐）
 
-1. 下载 `shebeiguanjia-setup-1.2.3.exe`
+1. 下载 `shebeiguanjia-setup-1.2.4.exe`
 2. 双击安装（会请求管理员权限，因为要写 Program Files）
 3. 装完桌面出现快捷方式，双击打开
 4. 默认访问密码 `admin123`，**登录后请立即修改**
 
 ### 方式二：免安装版
 
-下载 `shebeiguanjia-portable-1.2.3.exe`，放到任意目录双击。控制台会显示访问地址：
+下载 `shebeiguanjia-portable-1.2.4.exe`，放到任意目录双击。控制台会显示访问地址：
 
 ```
 设备管家已启动
